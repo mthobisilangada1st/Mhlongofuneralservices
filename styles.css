@@ -273,6 +273,25 @@ body.menu-open { overflow: hidden; }
 .btn-icon { margin-right: 6px; }
 
 /* ==========================================
+   Presidential Plan
+========================================== */
+.presidential { background: var(--white); }
+.presidential-grid { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); align-items: start; }
+.presidential .plan-card.featured {
+  background: linear-gradient(180deg, #1c1c1c, #111111);
+  border-top-color: var(--gold);
+  color: white;
+}
+.presidential .plan-card.featured h3,
+.presidential .plan-card.featured .plan-price { color: var(--gold-light); }
+.presidential .plan-card.featured .plan-price span { color: #cfcfcf; }
+.presidential .plan-card.featured li { color: #e0e0e0; border-bottom-color: rgba(255,255,255,.12); }
+.presidential .plan-card li { font-size: .85rem; padding: 7px 0; }
+
+body.dark-mode .presidential { background: #111; }
+body.dark-mode .presidential .plan-card.featured { background: linear-gradient(180deg, #262218, #1a1a1a); }
+
+/* ==========================================
    Grocery Plan
 ========================================== */
 .grocery { background: var(--white); }
